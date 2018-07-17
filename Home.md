@@ -6,6 +6,6 @@ For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/s
 
 ## 3 ways to get started:
 1. git clone https://github.com/NCIP/ctat-metagenomics.git
-2. Conda installation
-3. Galaxy toolshed installation of the tool
+2. [Conda installation](https://github.com/NCIP/ctat-metagenomics/wiki/Conda-installation)
+3. [Galaxy toolshed installation of the tool](https://github.com/NCIP/ctat-metagenomics/wiki/Galaxy-toolshed-installation-of-the-tool)
 4. Run this tool via our [Trinity CTAT Galaxy Portal](https://galaxy.ncgas-trinity.indiana.edu).
