@@ -13,11 +13,11 @@
 ![Register](imgs/register.png)
 6. Go to the Admin tab on the top panel
 7. Select Install new tools and select Galaxy Test Tool Shed
-![New_tools](https://github.com/NCIP/ctat-metagenomics/blob/master/imgs/new_tools.png)
+![New_tools](imgs/new_tools.png)
 8. Search for ctat_metagenomics and install it
-![install](https://github.com/NCIP/ctat-metagenomics/blob/master/imgs/ctat_metagenomics_install.png)
+![install](imgs/ctat_metagenomics_install.png)
 9. Similarly install ctat_lncrna_data_manager
 10. Next download to ctat_metagenomics data resource on your server/machine, click on Local Data (under Admin Tab). Under Data Manager Tools select CTAT metagenomics annotations Data Manager and fill the form as below (this may take a while):
-![dm](https://github.com/NCIP/ctat-metagenomics/blob/master/imgs/ctat_meta_dm_install.png)
+![dm](imgs/ctat_meta_dm_install.png)
 11. If install and download was a success then upload fasta/fastq files using the Get Data tool. Some test data is available here.
 12. Run the ctat-metagenomics tool, leave all settings to default and select required genome. 
