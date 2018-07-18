@@ -10,7 +10,7 @@
 5. Register and login with your admin email id used in config/galaxy.yml as below:
 ![Register](imgs/register.png)
 6. Go to the Admin tab on the top panel
-7. Select Install new tools and select Galaxy Test Tool Shed
+7. Select Install new tools and select Galaxy Tool Shed
 ![New_tools](imgs/new_tools.png)
 8. Search for ctat_metagenomics and install it
 ![install](imgs/ctat_metagenomics_install.png)
