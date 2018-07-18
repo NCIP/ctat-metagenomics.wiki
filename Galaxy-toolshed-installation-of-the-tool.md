@@ -14,7 +14,8 @@
 ![New_tools](imgs/new_tools.png)
 8. Search for ctat_metagenomics and install it
 ![install](imgs/ctat_metagenomics_install.png)
-9. Similarly install ctat_lncrna_data_manager
+9. Similarly install ctat_centrifuge_indexes_data_manager
+![install_dm](imgs/ctat_metagenomics_dm.png)
 10. Next download to ctat_metagenomics data resource on your server/machine, click on Local Data (under Admin Tab). Under Data Manager Tools select CTAT metagenomics annotations Data Manager and fill the form as below (this may take a while):
 ![dm](imgs/ctat_meta_dm_install.png)
 11. If install and download was a success then upload fasta/fastq files using the Get Data tool. Some test data is available here.
